@@ -1,7 +1,3 @@
-Welcome to the studio wiki!
-We will progressively add more info here for usage, contributing, design decisions, etc. 
-
-
 ## Architecture
 Architecture walkthrough video: https://youtu.be/kXHBlSX1aas
 
