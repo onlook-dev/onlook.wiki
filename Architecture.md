@@ -1,4 +1,4 @@
-## Architecture
+## Video walkthrough
 Architecture walkthrough video: https://youtu.be/kXHBlSX1aas
 
 Timestamps:
@@ -9,3 +9,41 @@ Timestamps:
 * [04:35](https://www.youtube.com/watch?v=kXHBlSX1aas&t=275s) Example plugin for Babel
 * [05:30](https://www.youtube.com/watch?v=kXHBlSX1aas&t=330s) Example plugin usage in demo
 * [06:12](https://www.youtube.com/watch?v=kXHBlSX1aas&t=372s) Electron app directory structure
+
+## High-level architecture
+
+Typical electron architecture with an extra web view that holds the users' page
+
+<img width="898" alt="Studio Architecture" src="https://github.com/onlook-dev/studio/assets/31864905/992a01ec-b1e2-4ba7-8816-f8e5a7a405bf">
+
+## Directory structure
+```
+app ────┐       > Electron app
+        |
+        ├─┬ electron            
+        | |
+        │ ├─┬ main              > Main Node process
+        │ │ └── index           
+        | |
+        │ └─┬ preload           > Injected scripts
+        │   └── browserview     > React front-end entry point
+        │   └── webview         > The window inside of canvas
+        |
+        └─┬ src                 > React front-end
+          ├── routes            > Pages
+          └── lib               > Libraries
+demos ──┐ 
+        │     
+        ├── babel               > React demo app using nextjs
+        └── next                > React demo app using nextjs
+
+plugins ┐                       > Plugin library to instrument projects
+        │     
+        ├── babel 
+        └── next
+
+docs ────       > Docs React app
+
+cli ─────       > Npx script for setup
+
+```
