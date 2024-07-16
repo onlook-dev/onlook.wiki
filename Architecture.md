@@ -46,4 +46,7 @@ docs ────       > Docs React app
 
 cli ─────       > Npx script for setup
 
+backend ─       > Supabase backend
+
+
 ```
