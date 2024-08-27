@@ -1,3 +1,13 @@
+## V0 Features
+1. Insert, move and delete elements 
+2. Drag and drop elements in the cavas
+3. Multi-select components 
+4. Hot key editor support
+
+
+## V1 Features
+
+
 ## Large Miletones
 
 ### Browser
