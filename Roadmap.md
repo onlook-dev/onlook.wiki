@@ -1,9 +1,9 @@
 ## V0 Features
 1. Common Editor Functions
-  1.1 Insert, move and delete elements 
-  1.2 Drag and drop elements in the cavas
-  1.3 Multi-select components 
-  1.4 Support for hot keys 
+  1. Insert, move and delete elements
+  2. Drag and drop elements in the cavas
+  3. Multi-select components 
+  4. Support for hot keys 
 2. Read, write code from React application
 
 
