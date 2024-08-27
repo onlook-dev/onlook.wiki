@@ -1,13 +1,16 @@
 ## V0 Features
-### Common Editor Functions
-The key priority for Version 0 is to support basic editor functionality, allowing users to create and edit projects with ease. Some of the new features added in this version are:
+The main goal for Version 0 is to support basic editor functionality, allowing users to create and edit projects with ease. Some of the new features added in this version are:
+### New additions to Editor
+
+#### Editing capabilities
 * [Insert, move and delete elements](https://github.com/onlook-dev/onlook/issues/172)
-* [Drag and drop elements in the canvas](https://github.com/onlook-dev/onlook/issues/157)
-* [Multi-select and edit components](https://github.com/onlook-dev/onlook/issues/173) 
-* [Copy and paste selected components](https://github.com/onlook-dev/onlook/issues/171)
 * [Support for hot keys](https://github.com/onlook-dev/onlook/issues/152)
 * [Toolbar UI for Editor](https://github.com/onlook-dev/onlook/issues/98)
+#### Layers and Components
+* [Copy and paste selected components](https://github.com/onlook-dev/onlook/issues/171)
 * [Navigation UI for layers](https://github.com/onlook-dev/onlook/pull/78)
+* [Drag and drop elements in the canvas](https://github.com/onlook-dev/onlook/issues/157)
+* [Multi-select and edit components](https://github.com/onlook-dev/onlook/issues/173) 
 
 ### Code Support
 * Read code from application
@@ -15,7 +18,7 @@ The key priority for Version 0 is to support basic editor functionality, allowin
 
 
 ## V1 Features
-
+V1 will focus on improving editor capabilities of Onlook as well as 
 
 ## Large Miletones
 
