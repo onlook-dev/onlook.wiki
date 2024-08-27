@@ -1,10 +1,15 @@
 ## V0 Features
 The main goal for Version 0 is to support basic editor functionality, allowing users to create and edit projects with ease. Some of the new features added in this version are:
-### New additions to Editor
+### New feature additions
+
+#### Onboarding
+* [Detect if user does not have Onlook plugin](https://github.com/onlook-dev/onlook/issues/117)
+* [Welcome pop-up for new users](https://github.com/onlook-dev/onlook/issues/72)
 
 #### Editing capabilities
 * [Insert, move and delete elements](https://github.com/onlook-dev/onlook/issues/172)
 * [Support for hot keys](https://github.com/onlook-dev/onlook/issues/152)
+* [Undo and redo task history](https://github.com/onlook-dev/onlook/issues/61)
 * [Toolbar UI for Editor](https://github.com/onlook-dev/onlook/issues/98)
 #### Layers and Components
 * [Copy and paste selected components](https://github.com/onlook-dev/onlook/issues/171)
@@ -12,13 +17,17 @@ The main goal for Version 0 is to support basic editor functionality, allowing u
 * [Drag and drop elements in the canvas](https://github.com/onlook-dev/onlook/issues/157)
 * [Multi-select and edit components](https://github.com/onlook-dev/onlook/issues/173) 
 
-### Code Support
+#### Code Support
 * Read code from application
 * Write code to application
 
+### Bug Fixes
+* [Recompute DOM on new object insertion](https://github.com/onlook-dev/onlook/issues/183)
+* [Persist layer detection after writing to code](https://github.com/onlook-dev/onlook/issues/151)
+* [Component unselected after writing to code](https://github.com/onlook-dev/onlook/issues/185)
 
 ## V1 Features
-V1 will focus on improving editor capabilities of Onlook as well as 
+V1 will focus on improving Onlook's onboarding experience and adding advanced editing functionalities
 
 ## Large Miletones
 
