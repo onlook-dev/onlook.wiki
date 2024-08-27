@@ -10,8 +10,8 @@ The key priority for Version 0 is to support basic editor functionality, allowin
 * [Navigation UI for layers](https://github.com/onlook-dev/onlook/pull/78)
 
 ### Code Support
-* Read code from React App
-* Write code from application
+* Read code from application
+* Write code to application
 
 
 ## V1 Features
