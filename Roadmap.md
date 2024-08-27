@@ -6,6 +6,13 @@ The key priority for Version 0 is to support basic editor functionality, allowin
 * [Multi-select and edit components](https://github.com/onlook-dev/onlook/issues/173) 
 * [Copy and paste selected components](https://github.com/onlook-dev/onlook/issues/171)
 * [Support for hot keys](https://github.com/onlook-dev/onlook/issues/152)
+* [Toolbar UI for Editor](https://github.com/onlook-dev/onlook/issues/98)
+* [Navigation UI for layers](https://github.com/onlook-dev/onlook/pull/78)
+
+### Code Support
+* Read code from React App
+* Write code from application
+
 
 ## V1 Features
 
