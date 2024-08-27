@@ -1,14 +1,11 @@
 ## V0 Features
 ### Common Editor Functions
 The key priority for Version 0 is to support basic editor functionality, allowing users to create and edit projects with ease. Some of the new features added in this version are:
-* Insert, move and delete elements
-* Drag and drop elements in the cavas
-* Multi-select and edit components 
-* Copy and paste selected components 
-* Support for hot keys 
-
-### Read, write code from React application
- 
+* [Insert, move and delete elements](https://github.com/onlook-dev/onlook/issues/172)
+* [Drag and drop elements in the canvas](https://github.com/onlook-dev/onlook/issues/157)
+* [Multi-select and edit components](https://github.com/onlook-dev/onlook/issues/173) 
+* [Copy and paste selected components](https://github.com/onlook-dev/onlook/issues/171)
+* [Support for hot keys](https://github.com/onlook-dev/onlook/issues/152)
 
 ## V1 Features
 
