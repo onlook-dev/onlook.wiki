@@ -58,3 +58,19 @@ backend ─                       > Supabase backend
 
 
 ```
+
+## Technical details
+
+#### Visual editing
+
+Onlook is technically a browser that points to your localhost running the app. It can manipulate the DOM like a Chrome Devtool, and all these changes are injected into the page through a CSS stylesheet or DOM manipulation. The changes are non-persistent until written to code. 
+
+#### Write to code
+To translate the changes to code, we inject an attribute into the DOM elements at build-time that points back to the code like a sourcemap. The attribute gives us the location of the code block, and the component scope [1]. We then find the code, parse it into an AST, inject the styles, then write it back. 
+
+#### Framework support 
+This technique is framework agnostic as we can swap in a different compiler for another framework[2]. It can work for any codebase as we’re just using open standards that don’t require any custom code. The code generated is written directly into your codebase, locally, so you can always take the output without being locked-in to the tool.
+
+
+#### Actions
+All the changes made are stored as actions. This allows them to be serialized, stored, and reproduced. We did it this way so eventually we can introduce online collaboration or letting an agent generate actions. To do this, we’d just need to serve the locally running page and resolve incoming actions.  
