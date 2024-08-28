@@ -3,8 +3,8 @@
 1. <a href="#what">What Is Onlook?</a>
 1. <a href="#purpose">What Is Onlook For?</a>
 1. <a href="#problem">What Problem Does Onlook Solve?</a>
-1. <a href="#principles">What Design Principles Underlie Hystrix?</a>
-1. <a href="#how">How Does Hystrix Accomplish Its Goals?</a>
+1. <a href="#principles">What Design Principles Underlie Onlook?</a>
+1. <a href="#next">What's next?</a>
 
 <a name="what" />
 
@@ -39,6 +39,7 @@ With Onlook:
 3. You get code you can use
 
 <a name="principles" />
+
 ## What Design Principles Underlie Onlook?
 
 Onlook works by:
@@ -46,7 +47,7 @@ Onlook works by:
 * Injecting a tracker at build time to tie the changes from the DOM back to where it is in code.
 * Use standard parsers to parse the code, inject the changes, and serialize it back.
 
-<a name="how" />
+<a name="next" />
 
 ## What's next?
 
