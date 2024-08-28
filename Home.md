@@ -10,9 +10,9 @@
 
 ## What Is Onlook?
 
-Onlook is an open-sourced desktop app that lets you visually edit your locally running React app, then write your changes back to code in real-time. 
+Onlook is an open-sourced desktop app that lets you visually edit your locally running React app, then write your changes back to code in real time. 
 
-Onlook lets you visually develop UI while fully owning your code. There are other visual builders out there, but they either require you to upload your code to the cloud or have a super lengthy setup process. Onlook runs locally, deterministically, and only needs a single line config change (npx onlook) to work.
+Onlook lets you visually develop UI while fully owning your code. There are other visual builders out there, but they either require you to upload your code to the cloud or have a super lengthy setup process. Onlook runs locally, deterministically, and only needs a single line config change (`npx onlook`) to work.
 
 <a name="purpose" />
 
@@ -28,7 +28,7 @@ With Onlook you can:
 
 ## What Problem Does Onlook Solve?
 
-Write code for UI is tedious. This is why no-code tool exist. The problem is that no-code tools all have the following issues:
+Writing code for UI is tedious. This is why no-code tools exist. The problem is that no-code tools all have the following issues:
 1. Try to own your codebase
 2. Make you migrate
 3. Write bad code that you can't use
