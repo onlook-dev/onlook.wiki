@@ -44,7 +44,7 @@ V1 will focus on improving Onlook's onboarding experience and adding advanced ed
 * Additional CSS feature support
 * Hide and expand layers on click
 * [Display dimensions for selected component](https://github.com/onlook-dev/onlook/issues/97)
-* [Detecting fit dimensions] (https://github.com/onlook-dev/onlook/issues/101)
+* [Detecting fit dimensions](https://github.com/onlook-dev/onlook/issues/101)
 
 <!--
 ## Large Miletones
