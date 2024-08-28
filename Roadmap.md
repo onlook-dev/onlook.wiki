@@ -16,15 +16,15 @@ The main goal for Version 0 is to support basic editor functionality, allowing u
 * [Navigation UI for layers](https://github.com/onlook-dev/onlook/pull/78)
 * [Drag and drop elements in the canvas](https://github.com/onlook-dev/onlook/issues/157)
 * [Multi-select and edit components](https://github.com/onlook-dev/onlook/issues/173) 
-* [Support frame resizing] (https://github.com/onlook-dev/onlook/issues/71)
+* [Support frame resizing](https://github.com/onlook-dev/onlook/issues/71)
 
 #### Code Support
 * Read code from application
 * Write code to application
 
 #### Frameworks
-* [Support for Remix] (https://github.com/onlook-dev/onlook/issues/46)
-* [Support for Astro] (https://github.com/onlook-dev/onlook/issues/41)
+* [Support for Remix](https://github.com/onlook-dev/onlook/issues/46)
+* [Support for Astro](https://github.com/onlook-dev/onlook/issues/41)
 
 ### Bug Fixes
 * [Recompute DOM on new object insertion](https://github.com/onlook-dev/onlook/issues/183)
