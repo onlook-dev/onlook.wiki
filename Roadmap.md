@@ -30,7 +30,7 @@ The main goal for Version 0 is to support basic editor functionality, allowing u
 * [Recompute DOM on new object insertion](https://github.com/onlook-dev/onlook/issues/183)
 * [Persist layer detection after writing to code](https://github.com/onlook-dev/onlook/issues/151)
 * [Component unselected after writing to code](https://github.com/onlook-dev/onlook/issues/185)
-* [Developer mode displayed on app open] (https://github.com/onlook-dev/onlook/issues/156)
+* [Developer mode displayed on app open](https://github.com/onlook-dev/onlook/issues/156)
 
 ## V1 Features
 V1 will focus on improving Onlook's onboarding experience and adding advanced editing functionalities
