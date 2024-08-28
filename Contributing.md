@@ -7,11 +7,11 @@ Please note we have a[ code of conduct](./CODE_OF_CONDUCT.md), please follow it 
 
 1. To create a Pull Request (PR), [create a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) of the project. 
 
-![Fork](./assets/fork.png)
+![fork](https://github.com/user-attachments/assets/d1c3b3a3-a170-4507-8ccc-e10d5afcfb69)
 
 2. Create your changes in your fork and [open a PR from that fork.](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
 
-![Contribute](./assets/contribute.png)
+![contribute](https://github.com/user-attachments/assets/2617f366-145d-4418-ba2e-582fc9aedc54)
 
 3. Update the PR description with details of the changes. Link the issue if relevant.
 4. Request a review of one of the maintainers. Once accepted, they will be able to merge your PR. 
