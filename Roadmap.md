@@ -16,19 +16,37 @@ The main goal for Version 0 is to support basic editor functionality, allowing u
 * [Navigation UI for layers](https://github.com/onlook-dev/onlook/pull/78)
 * [Drag and drop elements in the canvas](https://github.com/onlook-dev/onlook/issues/157)
 * [Multi-select and edit components](https://github.com/onlook-dev/onlook/issues/173) 
+* [Support frame resizing] (https://github.com/onlook-dev/onlook/issues/71)
 
 #### Code Support
 * Read code from application
 * Write code to application
 
+#### Frameworks
+* [Support for Remix] (https://github.com/onlook-dev/onlook/issues/46)
+* [Support for Astro] (https://github.com/onlook-dev/onlook/issues/41)
+
 ### Bug Fixes
 * [Recompute DOM on new object insertion](https://github.com/onlook-dev/onlook/issues/183)
 * [Persist layer detection after writing to code](https://github.com/onlook-dev/onlook/issues/151)
 * [Component unselected after writing to code](https://github.com/onlook-dev/onlook/issues/185)
+* [Developer mode displayed on app open] (https://github.com/onlook-dev/onlook/issues/156)
 
 ## V1 Features
 V1 will focus on improving Onlook's onboarding experience and adding advanced editing functionalities
 
+### New Features
+#### Onboarding
+* Interactive tutorial for onboarding new users
+* Support importing projects
+
+#### Editing capabilities
+* Additional CSS feature support
+* Hide and expand layers on click
+* [Display dimensions for selected component](https://github.com/onlook-dev/onlook/issues/97)
+* [Detecting fit dimensions] (https://github.com/onlook-dev/onlook/issues/101)
+
+<!--
 ## Large Miletones
 
 ### Browser
@@ -80,4 +98,4 @@ V1 will focus on improving Onlook's onboarding experience and adding advanced ed
 * [ ] Explore using WebContentsView instead of WebViews tag
     1. WebViews are not officially supported by Electron
     2. Not being part of the DOM makes WebContentsView unattractive but gives more control. 
-    3. [See docs here](https://www.electronjs.org/docs/latest/tutorial/web-embeds)
+    3. [See docs here](https://www.electronjs.org/docs/latest/tutorial/web-embeds) -->
