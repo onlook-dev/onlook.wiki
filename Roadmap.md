@@ -43,6 +43,7 @@ V1 will focus on improving Onlook's onboarding experience and adding advanced ed
 #### Editing capabilities
 * Additional CSS feature support
 * Hide and expand layers on click
+* Support for reading, creating and deleting color variables
 * [Display dimensions for selected component](https://github.com/onlook-dev/onlook/issues/97)
 * [Detecting fit dimensions](https://github.com/onlook-dev/onlook/issues/101)
 
