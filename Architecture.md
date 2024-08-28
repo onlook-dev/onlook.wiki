@@ -18,35 +18,43 @@ Typical electron architecture with an extra web view that holds the users' page
 
 ## Directory structure
 ```
-app ────┐       > Electron app
+app ────┐                       > Onlook app
         |
         ├─┬ electron            
         | |
         │ ├─┬ main              > Main Node process
-        │ │ └── index           
+        │ │ └─── index           
         | |
         │ └─┬ preload           > Injected scripts
-        │   └── browserview     > React front-end entry point
-        │   └── webview         > The window inside of canvas
+        |   |
+        │   └─── browserview    > React front-end entry point
+        |   |
+        │   └─── webview        > The window inside of canvas
         |
         └─┬ src                 > React front-end
-          ├── routes            > Pages
-          └── lib               > Libraries
-demos ──┐ 
+          ├── routes           
+          └── lib              
+
+
+demos ──┐                       > Demo projects with Onlook setup for supported frameworks
         │     
-        ├── babel               > React demo app using nextjs
-        └── next                > React demo app using nextjs
+        ├── babel               
+        ├── next               
+        ├── astro               > (Not officially supported
+        ├── remix             
+        └── webpack             
+
 
 plugins ┐                       > Plugin library to instrument projects
         │     
         ├── babel 
         └── next
 
-docs ────       > Docs React app
+docs ────                       > Docs React app
 
-cli ─────       > Npx script for setup
+cli ─────                       > Npx script for setup
 
-backend ─       > Supabase backend
+backend ─                       > Supabase backend
 
 
 ```
