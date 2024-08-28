@@ -23,6 +23,7 @@ The main goal for Version 0 is to support basic editor functionality, allowing u
 * Write code to application
 
 #### Frameworks
+* [Onlook for Windows](https://github.com/onlook-dev/onlook/issues/143)
 * [Support for Remix](https://github.com/onlook-dev/onlook/issues/46)
 * [Support for Astro](https://github.com/onlook-dev/onlook/issues/41)
 
