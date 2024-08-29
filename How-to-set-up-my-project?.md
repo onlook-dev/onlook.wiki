@@ -1,7 +1,8 @@
 ## Use our CLI
 
-You should be able to run setup with our [CLI command](https://github.com/onlook-dev/onlook/tree/main/cli):
+You should be able to run setup with our [CLI command](https://github.com/onlook-dev/onlook/tree/main/cli). 
 
+In your project root, run:
 ```
 npx onlook
 ```
