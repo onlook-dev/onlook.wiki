@@ -1,6 +1,6 @@
 ## Use our CLI
 
-You should be able to run setup with our Npx command:
+You should be able to run setup with our [CLI command](https://github.com/onlook-dev/onlook/tree/main/cli):
 
 ```
 npx onlook
