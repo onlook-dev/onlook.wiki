@@ -46,7 +46,7 @@ demos ──┐                       > Demo projects with Onlook setup for supp
         │     
         ├── babel               
         ├── next               
-        ├── astro               > (Not officially supported
+        ├── astro               > (Not officially supported)
         ├── remix             
         └── webpack             
 
