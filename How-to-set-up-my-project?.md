@@ -18,7 +18,7 @@ It currently supports:
 ## Do it manually
 
 If not currently supported by the CLI, you can also manually set up the projects. See instructions for each framework:
-* [Next.js](https://www.npmjs.com/package/@onlook/nextjs)
+* [Next.js](https://github.com/onlook-dev/onlook/tree/main/plugins/next)
 * [CRA](https://www.npmjs.com/package/@onlook/babel-plugin-react)
 * [Webpack](https://www.npmjs.com/package/@onlook/babel-plugin-react)
 * [Remix](https://github.com/onlook-dev/onlook/tree/main/demos/remix)
