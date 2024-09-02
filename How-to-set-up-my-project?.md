@@ -22,5 +22,6 @@ If not currently supported by the CLI, you can also manually set up the projects
 * [CRA](https://www.npmjs.com/package/@onlook/babel-plugin-react)
 * [Webpack](https://www.npmjs.com/package/@onlook/babel-plugin-react)
 * [Remix](https://github.com/onlook-dev/onlook/tree/main/demos/remix)
+* [Vite](https://github.com/onlook-dev/onlook/tree/main/demos/remix)
 
 Check out the [demo projects](https://github.com/onlook-dev/onlook/tree/main/demos)
