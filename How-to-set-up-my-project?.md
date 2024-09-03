@@ -4,7 +4,7 @@ You should be able to run setup with our [CLI command](https://github.com/onlook
 
 In your project root, run:
 ```
-npx onlook
+npx onlook setup
 ```
 
 It currently supports:
