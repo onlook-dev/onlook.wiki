@@ -89,4 +89,6 @@ All the changes made are stored as actions. This allows them to be serialized, s
 
 ## How auth works
 
-We use Supabase for auth. When a Supabase token is found in `.env` or bundled into the env variables, we enable Supabase capabilities such as auth. When authentication starts, we open the OAuth page using the user's default browser. This redirects back to the electron app as the URL: `onlook://auth#params` wherein the params gives token access. We securely store these tokens and use them to access Supabase resources.
+We use Supabase for auth. When a Supabase token is found in `.env` or bundled into the env variables, we enable Supabase capabilities such as auth. 
+
+When authentication starts, we open the OAuth page using the user's default browser. This redirects back to the electron app as the URL: `onlook://auth#params` wherein the params gives token access. We securely store these tokens and use them to access Supabase resources.
