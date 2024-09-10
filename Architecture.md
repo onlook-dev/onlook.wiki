@@ -79,4 +79,14 @@ This technique is framework agnostic as we can swap in a different compiler for 
 
 
 #### Actions
-All the changes made are stored as actions. This allows them to be serialized, stored, and reproduced. We did it this way so eventually we can introduce online collaboration or letting an agent generate actions. To do this, we’d just need to serve the locally running page and resolve incoming actions.  
+All the changes made are stored as actions. This allows them to be serialized, stored, and reproduced. We did it this way so eventually, we can introduce online collaboration or let an agent generate actions. To do this, we’d just need to serve the locally running page and resolve incoming actions.  
+
+
+
+## How the canvas works
+
+<img width="483" alt="Screenshot_2024-07-13_at_2 37 00_PM" src="https://github.com/user-attachments/assets/bb7ee0eb-e163-474a-a87c-12cf9b3d4a42">
+
+## How auth works
+
+We use Supabase for auth. When a Supabase token is found in `.env` or bundled into the env variables, we enable Supabase capabilities such as auth. When authentication starts, we open the OAuth page using the user's default browser. This redirects back to the electron app as the URL: `onlook://auth#params` wherein the params gives token access. We securely store these tokens and use them to access Supabase resources.
