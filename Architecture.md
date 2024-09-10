@@ -67,6 +67,8 @@ backend ─                       > Supabase backend
 
 ## Technical details
 
+## Hight-level overview
+
 #### Visual editing
 
 Onlook is technically a browser that points to your localhost running the app. It can manipulate the DOM like a Chrome Devtool, and all these changes are injected into the page through a CSS stylesheet or DOM manipulation. The changes are non-persistent until written to code. 
@@ -83,11 +85,11 @@ All the changes made are stored as actions. This allows them to be serialized, s
 
 
 
-## How the canvas works
+### How the canvas works
 
 <img width="483" alt="Screenshot_2024-07-13_at_2 37 00_PM" src="https://github.com/user-attachments/assets/bb7ee0eb-e163-474a-a87c-12cf9b3d4a42">
 
-## How auth works
+### How auth works
 
 We use Supabase for auth. When a Supabase token is found in `.env` or bundled into the env variables, we enable Supabase capabilities such as auth. 
 
