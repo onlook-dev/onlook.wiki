@@ -94,3 +94,18 @@ All the changes made are stored as actions. This allows them to be serialized, s
 We use Supabase for auth. When a Supabase token is found in `.env` or bundled into the env variables, we enable Supabase capabilities such as auth. 
 
 When authentication starts, we open the OAuth page using the user's default browser. This redirects back to the electron app as the URL: `onlook://auth#params` wherein the params gives token access. We securely store these tokens and use them to access Supabase resources.
+
+### How edits work
+How edits happen between the DOM, and writing to code
+
+Walkthrough video: https://youtu.be/aGUD9xS1XvA
+
+Timestamps: 
+
+* [00:00](https://www.youtube.com/watch?v=aGUD9xS1XvA&t=0s) Intro
+* [00:15](https://www.youtube.com/watch?v=aGUD9xS1XvA&t=15s) Editing element 
+* [00:56](https://www.youtube.com/watch?v=aGUD9xS1XvA&t=56s) How the edits work
+* [02:10](https://www.youtube.com/watch?v=aGUD9xS1XvA&t=130s) Other details
+
+<img width="905" alt="Screenshot 2024-10-01 at 5 23 08 PM" src="https://github.com/user-attachments/assets/e41e9c85-6516-4b40-9bc8-d7e8b5ceb1d3">
+
