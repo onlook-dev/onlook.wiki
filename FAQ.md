@@ -8,4 +8,6 @@ Otherwise, [open an issue](https://github.com/onlook-dev/onlook/issues/new/choos
 Yes, you can run Onlook from source by following the instructions [here](https://github.com/onlook-dev/onlook?tab=readme-ov-file#installation).
 
 If you'd like a production-level build instead of running from the command line, you can run 
-`npm run build` and `npm run package` in the `app` folder. Afterwhich you'll have a build you can use in `app/release/some-version-number`. You can use the .DMG file generated from that step to install Onlook to your machine. 
+`npm run build` and `npm run package` in the `app` folder. Afterwhich you'll have a build you can use in `app/release/some-version-number`. 
+
+You can then use the .DMG file generated from that step to install Onlook to your machine. 
