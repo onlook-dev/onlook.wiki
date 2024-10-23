@@ -14,7 +14,13 @@ Please note we have a[ code of conduct](https://github.com/onlook-dev/onlook/blo
 ![contribute](https://github.com/user-attachments/assets/2617f366-145d-4418-ba2e-582fc9aedc54)
 
 3. Update the PR description with details of the changes. Link the issue if relevant.
-4. Request a review of one of the maintainers. Once accepted, they will be able to merge your PR. 
+
+4. Be sure to check the box to "Allow edits from maintainer". This allows maintainers to update your PR if necessary which speeds up the review process. [See more here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/allowing-changes-to-a-pull-request-branch-created-from-a-fork).
+
+<img width="1327" alt="Screenshot_2024-10-22_at_11 31 50_PM" src="https://github.com/user-attachments/assets/5434ad69-bf5e-4136-be47-81aa8328f9ab">
+
+
+5. Request a review of one of the maintainers. Once accepted, they will be able to merge your PR. 
 
 ## Style guide
 
