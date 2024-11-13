@@ -1,19 +1,45 @@
 ## Video walkthrough
 
-Architecture walkthrough video: https://youtu.be/yGThvRorXtI
+Architecture walkthrough video: https://youtu.be/mqZGNsjmdpw
 
 Timestamps:
+1. Overview:
+* [00:00](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=0s) Intro
+* [00:15](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=15s) What is Onlook
+* [1:37](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=97s) Directory structure
 
-* [00:00](https://www.youtube.com/watch?v=yGThvRorXtI&t=0s) Intro
-* [00:31](https://www.youtube.com/watch?v=yGThvRorXtI&t=31s) How visual editing works
-* [01:25](https://www.youtube.com/watch?v=yGThvRorXtI&t=85s) How Onlook understands your code
-* [01:59](https://www.youtube.com/watch?v=yGThvRorXtI&t=119s) How to set up for your project
-* [03:01](https://www.youtube.com/watch?v=yGThvRorXtI&t=181s) The Onlook app architecture
-* [04:23](https://www.youtube.com/watch?v=yGThvRorXtI&t=263s) Directory structure
-* [05:45](https://www.youtube.com/watch?v=yGThvRorXtI&t=345s) Other technical details 
-* [06:48](https://www.youtube.com/watch?v=yGThvRorXtI&t=408s) Outro
+2. Electron:
+* [2:09](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=129s) Electron architecture
+* [3:11](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=191s) Electron Node server
+
+3. React app:
+[* 3:34](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=214s) React Browser window
+* [5:44](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=344s) React app
+* [6:14](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=374s) Routing
+* [7:07](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=427s) Editor page
+
+4. Webview:
+* [9:12](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=552s) Webview
+* [11:23](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=683s) Webview script
+
+5. Updating style:
+* [13:14](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=794s) How update style works - Concept
+* [14:08](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=848s) How update style works - Code
+* [16:08](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=968s) Update style action
+* [18:42](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=1122s) How update style writes to code
+
+6. AI Chat:
+* [24:43](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=1483s) AI Chat demo
+* [26:44](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=1604s) Conversations
+* [29:21](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=1761s) Prompting
+* [30:38](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=1838s) Resolving the stream response
+
+7. Conclusion 
+* [32:41](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=1961s) Closing
+* [33:36](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=2016s) Contact me with any questions
 
 Previous walkthrough video
+* [Aug 28th, 2024](https://youtu.be/yGThvRorXtI)
 * [Jul 10, 2024](https://youtu.be/kXHBlSX1aas)  
 
 ## High-level architecture
