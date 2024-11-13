@@ -48,49 +48,6 @@ Typical electron architecture with an extra web view that holds the users' page
 
 <img width="898" alt="Studio Architecture" src="https://github.com/onlook-dev/studio/assets/31864905/992a01ec-b1e2-4ba7-8816-f8e5a7a405bf">
 
-## Directory structure
-```
-app ────┐                       > Onlook app
-        |
-        ├─┬ electron            
-        | |
-        │ ├─┬ main              > Main Node process
-        │ │ └─── index           
-        | |
-        │ └─┬ preload           > Injected scripts
-        |   |
-        │   └─── browserview    > React front-end entry point
-        |   |
-        │   └─── webview        > The window inside of canvas
-        |
-        └─┬ src                 > React front-end
-          ├── routes           
-          └── lib              
-
-
-demos ──┐                       > Demo projects with Onlook setup for supported frameworks
-        │     
-        ├── babel               
-        ├── next               
-        ├── astro               > (Not officially supported)
-        ├── remix             
-        └── webpack             
-
-
-plugins ┐                       > Plugin library to instrument projects
-        │     
-        ├── babel 
-        └── next
-
-docs ────                       > Docs React app
-
-cli ─────                       > Npx script for setup
-
-backend ─                       > Supabase backend
-
-
-```
-
 ## Technical details
 
 ## Hight-level overview
