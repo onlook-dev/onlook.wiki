@@ -57,3 +57,5 @@ To install the dependency using Node.js ([source](https://stackoverflow.com/ques
 After the installation it will prompt you to this window, it will automatically download the necessary dependencies gyp-installation
 
 ![image](https://github.com/user-attachments/assets/e1089752-8ce0-4011-aac3-b48d7f843472)
+
+Note: Even if you have Node installed, running the installation process and checking the box is crucial to get all the necessary depedencies.
