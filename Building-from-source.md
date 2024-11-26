@@ -7,7 +7,7 @@ You can build and run Onlook from source. The steps are:
 git clone https://github.com/onlook-dev/onlook.git
 ``` 
 
-### 2. Get Bun 
+### 2. Install Bun 
 
 Our preferred Node runtime is [Bun](https://bun.sh/) (better alternative to npm)
 
@@ -39,7 +39,6 @@ bun dev
 ```
 
 # Common issues
- There are some gotchas outlined below:
 
 ### 1. Windows fails to install node-pty dependencies
 
