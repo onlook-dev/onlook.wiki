@@ -51,7 +51,9 @@ To install the dependency using Node.js ([source](https://stackoverflow.com/ques
 2. Download LTS version for windows
 3. Follow the installation instructions
 4. When you got to this window, check the checkbox 
+
 ![image](https://github.com/user-attachments/assets/56c6802f-7758-40d9-b59b-0c65162d8741)
 
 After the installation it will prompt you to this window, it will automatically download the necessary dependencies gyp-installation
+
 ![image](https://github.com/user-attachments/assets/e1089752-8ce0-4011-aac3-b48d7f843472)
