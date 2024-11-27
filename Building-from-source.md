@@ -1,6 +1,6 @@
 # Instructions
 
-##Prerequesite:
+## Prerequesite:
 We have similar depdencies requirements to VsCode. Follow the steps here: https://github.com/microsoft/vscode/wiki/How-to-Contribute#prerequisites
 
 ## Build
