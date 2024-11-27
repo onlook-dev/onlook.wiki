@@ -1,15 +1,20 @@
 # Instructions
+
+##Prerequesite:
+We have similar depdencies requirements to VsCode. Follow the steps here: https://github.com/microsoft/vscode/wiki/How-to-Contribute#prerequisites
+
+## Build
 You can build and run Onlook from source. The steps are:
 
-### 1. Clone the repo from GitHub
+### 1. Install Bun 
+
+Our preferred Node runtime is [Bun](https://bun.sh/) (better alternative to npm)
+
+### 2. Clone the repo from GitHub
 
 ```bash
 git clone https://github.com/onlook-dev/onlook.git
 ``` 
-
-### 2. Install Bun 
-
-Our preferred Node runtime is [Bun](https://bun.sh/) (better alternative to npm)
 
 Linux/MacOS
 ```bash
