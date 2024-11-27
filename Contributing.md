@@ -30,6 +30,6 @@ We try to follow guidelines from [Clean Code](https://gist.github.com/wojteklu/7
 
 
 ## Building and running
-You can build the project from source here:
+You can build the project from source using instructions here:
 https://github.com/onlook-dev/onlook/wiki/Building-from-source
 
