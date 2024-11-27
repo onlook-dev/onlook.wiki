@@ -28,3 +28,8 @@ We try to follow guidelines from [Clean Code](https://gist.github.com/wojteklu/7
 
 "Leave the code cleaner, not messier, than how you found it". 
 
+
+## Building and running
+You can build the project from source here:
+https://github.com/onlook-dev/onlook/wiki/Building-from-source
+
