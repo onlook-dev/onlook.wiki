@@ -1,10 +1,14 @@
 # Just hit play
 
-There is no longer a setup step. Just hit the play button in the bottom toolbar
+There is no setup or extra dependencies necessary. Just hit the play button in the bottom toolbar.
 
 ![AI Chat Auto-Complete](https://github.com/user-attachments/assets/e7a34c0a-1318-4d20-947c-96545ae720fb)
 
 ## Running into issues?
+
+Make sure your URL is pointing at the correct location. If it opens in your browser, it should open in Onlook. 
+
+<img width="454" alt="Screenshot 2024-12-03 at 5 43 00 PM" src="https://github.com/user-attachments/assets/1ee8af56-45a2-41e7-9662-1f63942c0233">
 
 Open the terminal to see if your app is running. 
 
@@ -12,7 +16,7 @@ Open the terminal to see if your app is running.
 
 
 ## Still have issues?
-Reach out to us in [Discord](https://discord.gg/hERDfFZCsH) or [Email](contact@onlook.dev)
+Reach out to us in [Discord](https://discord.gg/hERDfFZCsH) or [Email](contact@onlook.dev) we always reply within a few minutes (unless sleeping).
 
 # Previous method (no longer needed):
 
