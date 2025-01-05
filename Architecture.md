@@ -13,7 +13,7 @@ Timestamps:
 * [3:11](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=191s) Electron Node server
 
 3. React app:
-[* 3:34](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=214s) React Browser window
+* [3:34](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=214s) React Browser window
 * [5:44](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=344s) React app
 * [6:14](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=374s) Routing
 * [7:07](https://www.youtube.com/watch?v=mqZGNsjmdpw&list=PLeFyWJaeto-90M99tTL9nP8r-lGbd46Cc&index=4&t=427s) Editor page
