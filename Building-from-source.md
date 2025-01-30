@@ -23,6 +23,12 @@ Windows
 powershell -c "irm bun.sh/install.ps1 | iex"
 ```
 
+Note: For Windows, make sure you have windows build tools installed
+
+```bash
+bun install --global --production windows-build-tools
+```
+
 ### 3. Install dependencies
 
 Navigate to the repo
