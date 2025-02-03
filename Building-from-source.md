@@ -41,6 +41,11 @@ Run install command
 bun i
 ```
 
+Run setup command
+```
+bun run download_bun
+```
+
 ### 4. Run the app
 ```
 bun dev
