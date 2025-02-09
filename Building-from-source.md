@@ -57,3 +57,8 @@ https://github.com/onlook-dev/onlook/blob/main/apps/studio/.env.example
 ```
 bun dev
 ```
+
+
+## Common errors
+If running into errors with node-gyp on Windows, follow the instructions here: https://github.com/nodejs/node-gyp?tab=readme-ov-file#on-windows
+
