@@ -61,3 +61,10 @@ bun dev
 
 ## Common errors
 If running into errors with node-gyp, follow the instructions here: https://github.com/nodejs/node-gyp?tab=readme-ov-file#installation
+
+For Mac, you might need to run:
+```
+brew install python-setuptools
+xcode-select --install
+
+```
