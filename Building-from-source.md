@@ -66,5 +66,4 @@ For Mac, you might need to run:
 ```
 brew install python-setuptools
 xcode-select --install
-
 ```
