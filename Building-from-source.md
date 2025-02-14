@@ -60,5 +60,4 @@ bun dev
 
 
 ## Common errors
-If running into errors with node-gyp on Windows, follow the instructions here: https://github.com/nodejs/node-gyp?tab=readme-ov-file#on-windows
-
+If running into errors with node-gyp, follow the instructions here: https://github.com/nodejs/node-gyp?tab=readme-ov-file#installation
