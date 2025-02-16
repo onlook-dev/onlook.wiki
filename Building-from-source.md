@@ -67,3 +67,5 @@ For Mac, it may say your have Python install, but if the version is higher than 
 brew install python-setuptools
 xcode-select --install
 ```
+
+We may consider moving to pre-built version https://www.npmjs.com/package/@lydell/node-pty
