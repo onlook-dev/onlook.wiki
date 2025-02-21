@@ -48,10 +48,12 @@ bun run download_bun
 
 
 ### 4. Add env variables
-You can add your own env variables to run with Supbase and use your own Anthropic API keys
+You can add your own env variables to run with Supbase and use your own Anthropic API keys. 
 
 Example:
 https://github.com/onlook-dev/onlook/blob/main/apps/studio/.env.example
+
+NOTE: Make sure you add the env variables to the same directory as the corresponding `.env.example`. For example, the Anthropic API key `.env` file needs to go under `apps/studio`
 
 ### 5. Run the app
 ```
