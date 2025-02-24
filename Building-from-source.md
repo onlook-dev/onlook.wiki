@@ -75,7 +75,11 @@ xcode-select --install
 We may consider moving to pre-built version https://www.npmjs.com/package/@lydell/node-pty
 
 ### Deep linking going to electron
-When running in dev mode on MacOS, if deep linking is going to Electron instead of your app, you may see the screen below. In that case, there's a dangling protocol registered that needs to be remove. Run the command below.
+When running in dev mode on MacOS, if deep linking is going to Electron instead of your app, you may see the screen below. In that case, there's a dangling protocol registered that needs to be remove. 
+
+<img width="966" alt="Screenshot 2025-02-23 at 8 04 19 PM" src="https://github.com/user-attachments/assets/5b63f8d2-b8cc-4af0-bce5-37065d71374c" />
+
+Copy the path and run the command below. Example:
 ```
-/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -u "path/to/project/node_modules/electron/dist/Electron.app"
+/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -u "Users/kietho/workplace/onlook/clones/dev-1/node_modules/electron/dist/Electron.app/Contents/MacOS/Electron"
 ```
