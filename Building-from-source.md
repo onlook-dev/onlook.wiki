@@ -62,6 +62,8 @@ bun dev
 
 
 ## Common errors
+
+### Node-gyp errors
 If running into errors with node-gyp, follow the instructions here: https://github.com/nodejs/node-gyp?tab=readme-ov-file#installation
 
 For Mac, it may say your have Python install, but if the version is higher than `3.12`, you may need to run:
@@ -71,3 +73,9 @@ xcode-select --install
 ```
 
 We may consider moving to pre-built version https://www.npmjs.com/package/@lydell/node-pty
+
+### Deep linking going to electron
+When running in dev mode on MacOS, if deep linking is going to Electron instead of your app, you may see the screen below. In that case, there's a dangling protocol registered that needs to be remove. Run the command below.
+```
+/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -u "path/to/project/node_modules/electron/dist/Electron.app"
+```
