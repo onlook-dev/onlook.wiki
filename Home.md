@@ -33,8 +33,6 @@ With Onlook:
 - [Artifacts](Artifacts)
 - [Running locally](Running-locally) (build Onlook from source)
 - [Contributing](Contributing)
-- [Usage data and privacy](Usage-data-and-privacy)
-- [Previous versions of Onlook](Previous-versions)
 
 ## Links
 
