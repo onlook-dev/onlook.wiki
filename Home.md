@@ -1,58 +1,49 @@
-![brand](https://github.com/user-attachments/assets/1246746f-b2e8-4695-9b06-d58eb811ab75)
+# Onlook
 
-1. <a href="#what">What Is Onlook?</a>
-1. <a href="#purpose">What Is Onlook For?</a>
-1. <a href="#problem">What Problem Does Onlook Solve?</a>
-1. <a href="#principles">What Design Principles Underlie Onlook?</a>
-1. <a href="#next">What's next?</a>
+Onlook is the open-source developer tool for designers. It is a free, local-first desktop app where designers work on their team's real codebase with the coding agent they already use. You see your running app on a canvas, explore ideas side by side, and the code stays the source of truth.
 
-<a name="what" />
+## Download
 
-## What Is Onlook?
+- **macOS (Apple Silicon and Intel):** [onlook.com/install](https://www.onlook.com/install)
+- **Windows:** coming soon. Join the [Windows waitlist](https://www.onlook.com/waitlist?os=windows).
+- **Linux:** no Linux build is published. Join the [Linux waitlist](https://www.onlook.com/waitlist?os=linux).
 
-Onlook is an open-sourced desktop app that lets you visually edit your locally running React app, then write your changes back to code in real time. 
+You need a Claude Code or ChatGPT/Codex account to chat with the agent. Onlook does not sell model access.
 
-Onlook lets you visually develop UI while fully owning your code. There are other visual builders out there, but they either require you to upload your code to the cloud or have a super lengthy setup process. Onlook runs locally, deterministically, and only needs a single line config change (`npx onlook`) to work.
+## What Onlook is for
 
-<a name="purpose" />
+- Designing on your real app, so what you design is the product and not a mockup someone has to rebuild.
+- Exploring many ideas at once on an infinite canvas, such as every flow in your product, every state of a component, or several versions of one screen.
+- Handing engineers real code changes in a pull request that they can review or use as a reference for a build.
+- Sketching quick ideas as Artifacts and exporting them to share.
 
-## What Is Onlook For?
+## What problem it solves
 
-With Onlook you can:
-* Visually edit your React app like a design tool
-* Write the changes into code in real-time
-* Work with your existing project with no migration
-* Run all your code securely, locally
-
-<a name="problem" />
-
-## What Problem Does Onlook Solve?
-
-Writing code for UI is tedious. This is why no-code tools exist. The problem is that no-code tools all have the following issues:
-1. Try to own your codebase
-2. Make you migrate
-3. Write bad code that you can't use
+Most tools for working in code were built for engineers. Designers who work in code end up in a text editor, a terminal, and a git branch. The other path is a design tool that produces mockups, which get rebuilt and drift on the way to production.
 
 With Onlook:
-1. Your code never leaves your machine
-2. You don't need to migrate 
-3. You get code you can use
 
-<a name="principles" />
+1. Your code stays on your computer. There is no Onlook server between you and your code.
+2. You do not migrate your project. Onlook opens any Git repository and runs your own dev server.
+3. Every change is a normal git diff in a worktree, so you work with and review real code.
 
-## What Design Principles Underlie Onlook?
+## Pages in this wiki
 
-Onlook works by:
-* Editing your UI in the browser, all changes are ephemeral in the DOM. Similar to Chrome Devtool.
-* Injecting a tracker at build time to tie the changes from the DOM back to where it is in code.
-* Use standard parsers to parse the code, inject the changes, and serialize it back.
+- [How it works](How-it-works)
+- [Artifacts](Artifacts)
+- [Running locally](Running-locally) (build Onlook from source)
+- [Contributing](Contributing)
+- [Usage data and privacy](Usage-data-and-privacy)
+- [Previous versions of Onlook](Previous-versions)
 
-<a name="next" />
+## Links
 
-## What's next?
+- Website: [onlook.com](https://onlook.com)
+- Source: [github.com/onlook-dev/onlook](https://github.com/onlook-dev/onlook)
+- Discord: [discord.gg/hERDfFZCsH](https://discord.gg/hERDfFZCsH)
+- Email: [contact@onlook.com](mailto:contact@onlook.com)
+- Updates: [X](https://x.com/onlookdev), [LinkedIn](https://www.linkedin.com/company/onlook/), [YouTube](https://youtube.com/@onlookdev), [Substack](https://onlook.substack.com/)
 
-Now that we’ve built the core engine, we can start doing more visual builder features, fulfilling the “Webflow” part of our mission such as:
-* Detecting CSS variables in the page and letting you use them as “design tokens” in the UI.
-* Duplicating a page and A/B testing designs before committing to code.
-* Creating new components directly in the canvas.
-* Creating a front-end project from scratch using Onlook.
+## License
+
+Onlook's source code is distributed under the Apache License 2.0. See [LICENSE](https://github.com/onlook-dev/onlook/blob/v2/LICENSE). The license covers source code, not every asset in the repository. Onlook's icons, brand marks, DMG art, and sounds are not covered. See [ASSETS.md](https://github.com/onlook-dev/onlook/blob/v2/ASSETS.md) for what to replace if you fork.
