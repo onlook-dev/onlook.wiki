@@ -1,3 +1,4 @@
+![Onlook – the Open Source Developer Tool for Designers cover image](https://github.com/onlook-dev/onlook/blob/main/assets/web-preview.png)
 # Onlook
 
 Onlook is the open-source developer tool for designers. It is a free, local-first desktop app where designers work on their team's real codebase with the coding agent they already use. You see your running app on a canvas, explore ideas side by side, and the code stays the source of truth.
